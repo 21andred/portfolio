@@ -339,6 +339,28 @@ const PROGETTI = [
   /* ---------- Altri lavori ---------- */
 
   {
+    id: 'don-mario',
+    categoria: 'altri-lavori',
+    titolo: 'Don Mario, parrilla argentina',
+    cliente: 'Don Mario, Cavenago di Brianza',
+    colore: '#C2562B',
+    link: 'https://donmarioristorante.it/',
+    sommario: 'Il sito ufficiale di un ristorante argentino: un\'atmosfera scura e calda, tra brace e scintille, che racconta i tagli di carne, la cucina e la serata al ristorante. In tre lingue, con la carta completa e la prenotazione online.',
+    tag: ['Sito web', 'Italiano, inglese, spagnolo', 'Prenotazione online'],
+    en: {
+      titolo: 'Don Mario, Argentine grill',
+      sommario: 'The official website of an Argentine restaurant: a dark, warm mood of embers and sparks that tells the story of the cuts, the kitchen and an evening at the restaurant. In three languages, with the full menu and online booking.',
+      tag: ['Website', 'Italian, English, Spanish', 'Online booking']
+    },
+    immagini: [
+      'assets/siti/donmario/donmario-01.webp',
+      'assets/siti/donmario/donmario-02.webp',
+      'assets/siti/donmario/donmario-03.webp',
+      'assets/siti/donmario/donmario-04.webp'
+    ]
+  },
+
+  {
     id: 'homs',
     categoria: 'altri-lavori',
     titolo: 'Le Torri nel bosco',
