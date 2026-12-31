@@ -361,6 +361,50 @@ const PROGETTI = [
   },
 
   {
+    id: 'alegre',
+    categoria: 'altri-lavori',
+    titolo: 'Alegre, fun dining',
+    cliente: 'Alegre, Milano',
+    colore: '#2E3A70',
+    link: 'https://alegre-mi.netlify.app/',
+    sommario: 'Sito web per il ristorante di MOYSA, l\'hub musicale di Milano: un lusso caldo e sobrio con un tratto giocoso, tra video degli spazi, piatti signature e il catering per artisti e concerti. In italiano e inglese, con menu filtrabile e richiesta di preventivo.',
+    tag: ['Sito web', 'Italiano, inglese', 'Catering ed eventi'],
+    en: {
+      titolo: 'Alegre, fun dining',
+      sommario: 'Website for the restaurant inside MOYSA, Milan\'s music hub: warm, understated luxury with a playful touch, with videos of the spaces, signature dishes and catering for artists and concerts. In Italian and English, with a filterable menu and quote requests.',
+      tag: ['Website', 'Italian, English', 'Catering and events']
+    },
+    immagini: [
+      'assets/siti/alegre/alegre-01.webp',
+      'assets/siti/alegre/alegre-02.webp',
+      'assets/siti/alegre/alegre-03.webp',
+      'assets/siti/alegre/alegre-04.webp'
+    ]
+  },
+
+  {
+    id: 'artigiani-pizza',
+    categoria: 'altri-lavori',
+    titolo: 'Gli Artigiani della Pizza',
+    cliente: 'Gli Artigiani della Pizza, Cavenago di Brianza e Milano',
+    colore: '#8E1B14',
+    link: 'https://artigianipizza.netlify.app/',
+    sommario: 'Sito web per una pizzeria al trancio: il logo diventa un\'insegna al neon su fondo scuro, i tranci più amati sono raccontati uno per uno. Menu completo per sala e asporto, prenotazione via WhatsApp e ordini a domicilio.',
+    tag: ['Sito web', 'Menu sala e asporto', 'Prenotazione via WhatsApp'],
+    en: {
+      titolo: 'Gli Artigiani della Pizza',
+      sommario: 'Website for a pizza-by-the-slice restaurant: the logo becomes a neon sign on a dark background, and the best-loved slices are presented one by one. Full dine-in and takeaway menu, WhatsApp booking and home delivery.',
+      tag: ['Website', 'Dine-in and takeaway menu', 'WhatsApp booking']
+    },
+    immagini: [
+      'assets/siti/artigiani/artigiani-01.webp',
+      'assets/siti/artigiani/artigiani-02.webp',
+      'assets/siti/artigiani/artigiani-03.webp',
+      'assets/siti/artigiani/artigiani-04.webp'
+    ]
+  },
+
+  {
     id: 'homs',
     categoria: 'altri-lavori',
     titolo: 'Le Torri nel bosco',
