@@ -23,6 +23,8 @@
 
    - id              → nome breve univoco (minuscolo, senza spazi)
    - categoria       → 'packaging-design' oppure 'altri-lavori'
+   - sottocategoria  → (solo per 'altri-lavori') 'siti-web' oppure 'grafica':
+                       raggruppa le anteprime sotto un titoletto
    - titolo          → il nome del progetto sul sito
    - cliente         → (facoltativo) per chi è il lavoro
    - collaborazione  → (facoltativo) con chi hai collaborato
@@ -341,6 +343,7 @@ const PROGETTI = [
   {
     id: 'don-mario',
     categoria: 'altri-lavori',
+    sottocategoria: 'siti-web',
     titolo: 'Don Mario, parrilla argentina',
     cliente: 'Don Mario, Cavenago di Brianza',
     colore: '#C2562B',
@@ -363,15 +366,16 @@ const PROGETTI = [
   {
     id: 'alegre',
     categoria: 'altri-lavori',
+    sottocategoria: 'siti-web',
     titolo: 'Alegre, fun dining',
     cliente: 'Alegre, Milano',
     colore: '#2E3A70',
     link: 'https://alegre-mi.netlify.app/',
-    sommario: 'Sito web per il ristorante di MOYSA, l\'hub musicale di Milano: un lusso caldo e sobrio con un tratto giocoso, tra video degli spazi, piatti signature e il catering per artisti e concerti. In italiano e inglese, con menu filtrabile e richiesta di preventivo.',
+    sommario: 'Sito web di Alegre, ristorante fun dining a Milano: un lusso caldo e sobrio con un tratto giocoso, tra video degli spazi, piatti signature e il catering per artisti e concerti. In italiano e inglese, con menu filtrabile e richiesta di preventivo.',
     tag: ['Sito web', 'Italiano, inglese', 'Catering ed eventi'],
     en: {
       titolo: 'Alegre, fun dining',
-      sommario: 'Website for the restaurant inside MOYSA, Milan\'s music hub: warm, understated luxury with a playful touch, with videos of the spaces, signature dishes and catering for artists and concerts. In Italian and English, with a filterable menu and quote requests.',
+      sommario: 'Website for Alegre, a fun dining restaurant in Milan: warm, understated luxury with a playful touch, with videos of the spaces, signature dishes and catering for artists and concerts. In Italian and English, with a filterable menu and quote requests.',
       tag: ['Website', 'Italian, English', 'Catering and events']
     },
     immagini: [
@@ -385,6 +389,7 @@ const PROGETTI = [
   {
     id: 'artigiani-pizza',
     categoria: 'altri-lavori',
+    sottocategoria: 'siti-web',
     titolo: 'Gli Artigiani della Pizza',
     cliente: 'Gli Artigiani della Pizza, Cavenago di Brianza e Milano',
     colore: '#8E1B14',
@@ -407,6 +412,7 @@ const PROGETTI = [
   {
     id: 'homs',
     categoria: 'altri-lavori',
+    sottocategoria: 'grafica',
     titolo: 'Le Torri nel bosco',
     cliente: 'Homs, agenzia immobiliare',
     colore: '#2F6B4F',
@@ -427,6 +433,7 @@ const PROGETTI = [
   {
     id: 'gioia-pura',
     categoria: 'altri-lavori',
+    sottocategoria: 'grafica',
     titolo: 'Gens Aurea',
     cliente: 'Gioia Pura',
     colore: '#C79A2E',
@@ -447,6 +454,7 @@ const PROGETTI = [
   {
     id: 'locus-solus',
     categoria: 'altri-lavori',
+    sottocategoria: 'grafica',
     titolo: 'Locus Solus, libro visivo',
     contesto: 'Politecnico di Milano',
     colore: '#6D5BD0',

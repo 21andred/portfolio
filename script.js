@@ -15,7 +15,9 @@ const TESTI_IT = {
   'foto.vai': 'Vai alla foto',
   'foto.foto': 'foto',
   'foto.mancante': 'Immagine non trovata',
-  'progetti.visita': 'Visita il sito'
+  'progetti.visita': 'Visita il sito',
+  'progetti.sub.siti-web': 'Siti web',
+  'progetti.sub.grafica': 'Grafica e stampa'
 };
 
 const LINGUE = ['it', 'en'];
@@ -278,9 +280,18 @@ function renderizzaProgetti() {
 
   container.innerHTML = visibili.map((progetto, indice) => creaProgetto(progetto, indice)).join('');
 
+  // Le anteprime con una sottocategoria (es. "Siti web") vanno sotto un titoletto
   const overview = document.getElementById('progetti-overview');
   if (overview) {
-    overview.innerHTML = visibili.map((progetto) => creaAnteprima(progetto)).join('');
+    let gruppoPrecedente = null;
+    overview.innerHTML = visibili.map((progetto) => {
+      const gruppo = progetto.sottocategoria || null;
+      const titoletto = gruppo && gruppo !== gruppoPrecedente
+        ? `<h3 class="overview-gruppo">${t('progetti.sub.' + gruppo)}</h3>`
+        : '';
+      gruppoPrecedente = gruppo;
+      return titoletto + creaAnteprima(progetto);
+    }).join('');
   }
 
   osservaProgetti();

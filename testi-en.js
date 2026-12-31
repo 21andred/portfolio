@@ -44,6 +44,8 @@ const TESTI_EN = {
   'progetti.foto': 'photos',
   'progetti.vuoto': 'Photos coming soon',
   'progetti.visita': 'Visit the website',
+  'progetti.sub.siti-web': 'Websites',
+  'progetti.sub.grafica': 'Graphics and print',
 
   // Foto
   'foto.prec': 'Previous photo',
