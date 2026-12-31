@@ -7,27 +7,29 @@
      palette basta cambiare questi valori.
      (I colori dei singoli progetti sono in progetti-dati.js) */
 
-  /* Palette "Blu notte e giallo" */
+  /* Palette "Raven Black, Powder Blue, Poppy Red" */
   /* Colore di marca: testata, contatti, pulsanti scuri */
-  --brand: #16244A;
-  --brand-deep: #0D1733;
+  --brand: #0A0505;
+  --brand-deep: #030101;
   /* Bagliore sfumato nella testata e nei contatti */
-  --glow: #3E6FD8;
+  --glow: #CF2F2F;
 
   /* Testi e linee */
-  --ink: #121B33;
-  --ink-soft: #33405F;
-  --muted: #5A6684;
-  --line: #DCE0EA;
+  --ink: #120D0D;
+  --ink-soft: #3A3434;
+  --muted: #5B5656;
+  --line: #CFE2F0;
 
   /* Sfondo della pagina */
-  --paper: #FAF8F3;
+  --paper: #EEF6FC;
 
   /* Accento: pulsanti principali, sottolineature, dettagli */
-  --accent: #FFC43D;
-  --accent-deep: #8A6200;
+  --accent: #CF2F2F;
+  --accent-deep: #A31F22;
+  /* Secondo accento (azzurro polvere): dettagli sui fondi scuri */
+  --highlight: #BEDEF3;
   /* Testo sopra l'accento */
-  --on-accent: #0D1733;
+  --on-accent: #FFFFFF;
 
   /* Titoli: grottesco condensato (Archivo, asse di larghezza variabile) */
   --font-display: "Archivo", "Arial Narrow", system-ui, sans-serif;
@@ -186,7 +188,7 @@ button { font: inherit; }
 
 .hero :focus-visible { outline-color: #fff; }
 
-.hero-kicker { font-size: 0.9rem; font-weight: 700; letter-spacing: 0.02em; color: var(--accent); margin-bottom: 1rem; }
+.hero-kicker { font-size: 0.9rem; font-weight: 700; letter-spacing: 0.02em; color: var(--highlight); margin-bottom: 1rem; }
 
 /* Il nome, grande quanto la pagina permette */
 .hero-title {
@@ -589,7 +591,7 @@ button { font: inherit; }
     var(--brand);
   box-shadow: 0 30px 60px -30px color-mix(in srgb, var(--brand) 60%, transparent);
 }
-.about-photo img { width: 100%; height: 100%; object-fit: cover; }
+.about-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
 
 /* Senza foto: le iniziali al suo posto */
 .about-photo-initials {
